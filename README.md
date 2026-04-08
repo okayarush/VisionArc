@@ -19,7 +19,6 @@
 
 ![status](https://img.shields.io/badge/status-active_development-FF3C3C?style=for-the-badge&labelColor=000)
 ![patent](https://img.shields.io/badge/patent-pending-FFB800?style=for-the-badge&labelColor=000)
-![collab](https://img.shields.io/badge/KLE_Technological_University-0A66C2?style=for-the-badge&labelColor=000)
 
 </div>
 
